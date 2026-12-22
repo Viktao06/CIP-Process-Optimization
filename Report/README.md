@@ -1,1 +1,1 @@
-This is the report section with method and soon to come the report.
+This is the report section with method and report.
