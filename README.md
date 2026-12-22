@@ -1,6 +1,10 @@
 # CIP-Process-Optimization
 CIP Process Experiment and data analysis using ANOVA and DoE for the optimization of concentration and temperatures.
 
+What I've developed:
+Design of Experiments, ANOVA & Statistical Analysis, Factorial Experimental Design, Creativity, Resourcefulness.
+
+
 The underlying goal of the experiment was to improve the safety of operators while maintaining cleaning efficiency by reducing chemical concentration while increasing solution temperatures.
 
 I began the experiment by developing different soils to mimic the dirt found within our bioreactors. A mixture of yeast extract, xanthan gum, and skim milk powder was used. The soil would be applied to stainless steel caps (already weighed) from our bioreactors and left to dry overnight. 
